@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "helix-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "E:\\code\\helix-mcp",
+        "run",
+        "python",
+        "-m",
+        "helix_mcp.server"
+      ]
+    }
+  }
+}
